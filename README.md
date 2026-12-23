@@ -1,13 +1,8 @@
-## Hi, I'm Madyan 👋
+Hi, I'm Madyan.
 
-I'm building **SultanC**, a self-hosting systems programming language with first-class Arabic and English syntax.
+I created [SultanC](https://github.com/sultan-language/sultanc), a self-hosting systems programming language with first-class Arabic and English syntax. I also contribute to CPython.
 
-SultanC currently includes native ARM64 and x86-64 backends, ownership, generics, algebraic data types, pattern matching, an interpreter, and its own compiler toolchain.
-
-My focus is on making programming languages more accessible across languages without sacrificing systems-level control or compiler design quality.
-
-### SultanC
-https://github.com/sultan-language/sultanc
-
-### Support the project
-https://github.com/sponsors/supax0
+- [sultanc.dev](https://sultanc.dev)
+- [Playground](https://sultan-language.github.io/playground/)
+- [Nahr](https://github.com/supax0/nahr), a web framework for SultanC
+- [Sponsor my work](https://github.com/sponsors/supax0)
